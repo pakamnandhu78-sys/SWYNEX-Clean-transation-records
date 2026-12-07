@@ -1,0 +1,10 @@
+check,count,details
+Original records,525,Rows in supplied raw CSV
+Exact duplicate rows removed,25,Exact full-row duplicates; first copy retained
+Rows after exact duplicate removal,500,Original rows minus exact duplicate rows
+Duplicate order IDs after exact-row removal,0,Checked separately; no repeated order IDs remain
+Invalid dates,10,Strict YYYY-MM-DD parsing; invalid rows quarantined
+Missing unit_price,8,No price imputation; affected rows quarantined
+Rows with both invalid date and missing price,1,Overlap; counted once in quarantine
+Quarantined rows,17,Invalid date OR missing unit_price
+Accepted clean rows,483,Passed both required checks

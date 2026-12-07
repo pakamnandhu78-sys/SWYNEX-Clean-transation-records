@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Process input and reconcile accepted + quarantined with deduplicated rows,Loaded 525 rows; 25 exact duplicates removed; 483 accepted and 17 quarantined.,PASS,Actual raw dataset; reconciliation assertion
+T02,Missing or empty input,Raise ValueError with a clear empty-input message,Input dataset is empty or missing.,PASS,Executed empty DataFrame test
+T03,Constraint violation,Invalid ISO date must be detected and quarantined,Synthetic invalid date converted to NaT and flagged for quarantine.,PASS,Synthetic test row: date='not-a-date'
